@@ -1,0 +1,16 @@
+{
+  "name": "demo-agentconnect-undici",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Commitkin demo reproducing the undici #5811 HTTP/2 legacy dispatcher bridge regression reported in agentconnect-md/agentconnect#2514.",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "test": "node --test test/global-fetch-h2-bridge.test.mjs"
+  },
+  "dependencies": {
+    "undici": "8.10.2"
+  }
+}
