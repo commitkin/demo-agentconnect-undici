@@ -1,0 +1,18 @@
+# Separate passing control: nodejs/undici revert PR #5860 (1d4ea0a883bf33275d00c4db55377892180b2747)
+# Consumer commit: 71f1529abce9891ad37cf1fc8a8f6e66b160f4e4
+# Runtime: node v24.24.0 (bundled undici 7.30.4), npm 11.21.3, arch x86_64
+# Packed tarball: undici-8.11.0.tgz (sha256 0aa85ada210e79d5083c4529a151a877994d9be341ad88e4ce13dc8248db5aea)
+# Loaded undici: /tmp/ctrl-app/node_modules/undici/index.js 8.11.0
+# Command: node --test test/global-fetch-h2-bridge.test.mjs
+(node:76) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ importing undici preserves gzip decoding for Node global fetch over HTTP/2 (172.97075ms)
+✔ importing undici preserves redirects for Node global fetch over HTTP/2 (33.450458ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1103.862251

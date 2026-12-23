@@ -1,0 +1,579 @@
+downstream	Set up job	﻿2026-12-23T17:53:20.0506331Z Current runner version: '2.338.2'
+downstream	Set up job	2026-12-23T17:53:20.0535159Z ##[group]Runner Image Provisioner
+downstream	Set up job	2026-12-23T17:53:20.0536067Z Hosted Compute Agent
+downstream	Set up job	2026-12-23T17:53:20.0536754Z Version: 20261207.648
+downstream	Set up job	2026-12-23T17:53:20.0537516Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+downstream	Set up job	2026-12-23T17:53:20.0538249Z Build Date: 2026-12-07T12:11:09Z
+downstream	Set up job	2026-12-23T17:53:20.0539073Z Worker ID: {c225ca1c-a19f-41f4-a646-e4f5df8b3ac0}
+downstream	Set up job	2026-12-23T17:53:20.0539816Z Region: eastus2
+downstream	Set up job	2026-12-23T17:53:20.0540483Z Cloud: Azure
+downstream	Set up job	2026-12-23T17:53:20.0541099Z ##[endgroup]
+downstream	Set up job	2026-12-23T17:53:20.0542476Z ##[group]Operating System
+downstream	Set up job	2026-12-23T17:53:20.0543547Z Ubuntu
+downstream	Set up job	2026-12-23T17:53:20.0544117Z 26.04.1
+downstream	Set up job	2026-12-23T17:53:20.0544658Z LTS
+downstream	Set up job	2026-12-23T17:53:20.0545356Z ##[endgroup]
+downstream	Set up job	2026-12-23T17:53:20.0545940Z ##[group]Runner Image
+downstream	Set up job	2026-12-23T17:53:20.0546626Z Image: ubuntu-26.04
+downstream	Set up job	2026-12-23T17:53:20.0547226Z Version: 20261214.36.1
+downstream	Set up job	2026-12-23T17:53:20.0548291Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+downstream	Set up job	2026-12-23T17:53:20.0550106Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+downstream	Set up job	2026-12-23T17:53:20.0551530Z ##[endgroup]
+downstream	Set up job	2026-12-23T17:53:20.0552566Z ##[group]GITHUB_TOKEN Permissions
+downstream	Set up job	2026-12-23T17:53:20.0555557Z Metadata: read
+downstream	Set up job	2026-12-23T17:53:20.0556209Z ##[endgroup]
+downstream	Set up job	2026-12-23T17:53:20.0558744Z Secret source: Actions
+downstream	Set up job	2026-12-23T17:53:20.0559780Z Cache mode: write
+downstream	Set up job	2026-12-23T17:53:20.0560748Z Prepare workflow directory
+downstream	Set up job	2026-12-23T17:53:20.1064631Z Prepare all required actions
+downstream	Set up job	2026-12-23T17:53:20.1137765Z Complete job name: downstream
+downstream	Run downstream tests	﻿2026-12-23T17:53:20.6408568Z ##[group]Run set -euo pipefail
+downstream	Run downstream tests	2026-12-23T17:53:20.6409497Z ^[[36;1mset -euo pipefail^[[0m
+downstream	Run downstream tests	2026-12-23T17:53:20.6410207Z ^[[36;1mcd "$RUNNER_TEMP"^[[0m
+downstream	Run downstream tests	2026-12-23T17:53:20.6411461Z ^[[36;1mcurl -fsS "$COMMITKIN_URL/runner/releases/$COMMITKIN_BINARY_SHA256/commitkin-linux-amd64" -o commitkin^[[0m
+downstream	Run downstream tests	2026-12-23T17:53:20.6413111Z ^[[36;1mecho "$COMMITKIN_BINARY_SHA256  commitkin" | sha256sum --check^[[0m
+downstream	Run downstream tests	2026-12-23T17:53:20.6414161Z ^[[36;1mchmod +x commitkin^[[0m
+downstream	Run downstream tests	2026-12-23T17:53:20.6414864Z ^[[36;1m./commitkin ci^[[0m
+downstream	Run downstream tests	2026-12-23T17:53:20.6888472Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+downstream	Run downstream tests	2026-12-23T17:53:20.6889771Z env:
+downstream	Run downstream tests	2026-12-23T17:53:20.6890644Z   COMMITKIN_URL: https://app.commitkin.com
+downstream	Run downstream tests	2026-12-23T17:53:20.6891519Z   EXECUTION_ID: 01a2a409-082c-7b29-94b4-d62800a19d06
+downstream	Run downstream tests	2026-12-23T17:53:20.6893047Z   COMMITKIN_NPM_IMAGE: node:24.24.0-bookworm@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f
+downstream	Run downstream tests	2026-12-23T17:53:20.6894468Z   COMMITKIN_NPM_PREPARED: false
+downstream	Run downstream tests	2026-12-23T17:53:20.6895192Z   COMMITKIN_NPM_POSTGRES: 
+downstream	Run downstream tests	2026-12-23T17:53:20.6896127Z   COMMITKIN_NPM_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.6896843Z   COMMITKIN_NPM_BUILD_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.6897854Z   COMMITKIN_PYTHON_IMAGE: ghcr.io/astral-sh/uv:python3.14-bookworm-slim
+downstream	Run downstream tests	2026-12-23T17:53:20.6898818Z   COMMITKIN_PYTHON_PREPARED: false
+downstream	Run downstream tests	2026-12-23T17:53:20.6899539Z   COMMITKIN_PYTHON_POSTGRES: 
+downstream	Run downstream tests	2026-12-23T17:53:20.6900327Z   COMMITKIN_PYTHON_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.6901017Z   COMMITKIN_PYTHON_BUILD_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7008149Z   COMMITKIN_PHP_IMAGE: composer:2.11.4@sha256:d301f89c4b4af25be5c735b80cac42e3caaa06c638006b10fa81ab39c4d92646
+downstream	Run downstream tests	2026-12-23T17:53:20.7010340Z   COMMITKIN_PHP_PREPARED: false
+downstream	Run downstream tests	2026-12-23T17:53:20.7011289Z   COMMITKIN_PHP_POSTGRES: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7012175Z   COMMITKIN_PHP_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7013296Z   COMMITKIN_PHP_BUILD_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7014326Z   COMMITKIN_GO_IMAGE: golang:1.27.5-bookworm
+downstream	Run downstream tests	2026-12-23T17:53:20.7015180Z   COMMITKIN_GO_PREPARED: false
+downstream	Run downstream tests	2026-12-23T17:53:20.7015779Z   COMMITKIN_GO_POSTGRES: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7016414Z   COMMITKIN_GO_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7016980Z   COMMITKIN_GO_BUILD_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7017577Z   COMMITKIN_RUST_IMAGE: rust:1.100.1-bookworm
+downstream	Run downstream tests	2026-12-23T17:53:20.7018230Z   COMMITKIN_RUST_PREPARED: false
+downstream	Run downstream tests	2026-12-23T17:53:20.7018930Z   COMMITKIN_RUST_POSTGRES: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7019487Z   COMMITKIN_RUST_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7020475Z   COMMITKIN_RUST_BUILD_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7021087Z   COMMITKIN_RUBYGEMS_IMAGE: ruby:4.0.10-bookworm
+downstream	Run downstream tests	2026-12-23T17:53:20.7021767Z   COMMITKIN_RUBYGEMS_PREPARED: false
+downstream	Run downstream tests	2026-12-23T17:53:20.7022396Z   COMMITKIN_RUBYGEMS_POSTGRES: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7023277Z   COMMITKIN_RUBYGEMS_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7023853Z   COMMITKIN_RUBYGEMS_BUILD_SETUP: 
+downstream	Run downstream tests	2026-12-23T17:53:20.7024755Z   COMMITKIN_BINARY_SHA256: 137d367cb2923b1836527feefe7bfc957a02d20f784dd938101530e92e7742fc
+downstream	Run downstream tests	2026-12-23T17:53:20.7025668Z ##[endgroup]
+downstream	Run downstream tests	2026-12-23T17:53:27.5944410Z commitkin: OK
+downstream	Run downstream tests	2026-12-23T17:53:27.6019924Z ::stop-commands::***
+downstream	Run downstream tests	2026-12-23T17:53:29.7937524Z docker.io/library/node@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f: Pulling from library/node
+downstream	Run downstream tests	2026-12-23T17:53:29.9945981Z ed3691e25b33: Pulling fs layer
+downstream	Run downstream tests	2026-12-23T17:53:29.9947184Z ec93e39fa999: Pulling fs layer
+downstream	Run downstream tests	2026-12-23T17:53:29.9948223Z d314edef81a7: Pulling fs layer
+downstream	Run downstream tests	2026-12-23T17:53:29.9948824Z 947a1ddac059: Pulling fs layer
+downstream	Run downstream tests	2026-12-23T17:53:29.9949741Z 27eaadc8f5a6: Pulling fs layer
+downstream	Run downstream tests	2026-12-23T17:53:29.9950588Z d55abb2a91a4: Pulling fs layer
+downstream	Run downstream tests	2026-12-23T17:53:29.9951160Z 7a0f09ed50fc: Pulling fs layer
+downstream	Run downstream tests	2026-12-23T17:53:29.9951637Z 75e0695c8c63: Pulling fs layer
+downstream	Run downstream tests	2026-12-23T17:53:30.0252242Z b6429579f3d5: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:30.1292300Z 27eaadc8f5a6: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:30.1309664Z ec93e39fa999: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:30.1317771Z d314edef81a7: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:30.3296149Z 92389a615225: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:30.3324585Z 947a1ddac059: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:30.5275101Z 7a0f09ed50fc: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:30.6254875Z ed3691e25b33: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:30.6258940Z 75e0695c8c63: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:31.3265415Z d55abb2a91a4: Download complete
+downstream	Run downstream tests	2026-12-23T17:53:31.8326555Z 7a0f09ed50fc: Pull complete
+downstream	Run downstream tests	2026-12-23T17:53:32.2301011Z 947a1ddac059: Pull complete
+downstream	Run downstream tests	2026-12-23T17:53:33.6296112Z ed3691e25b33: Pull complete
+downstream	Run downstream tests	2026-12-23T17:53:37.3269765Z 27eaadc8f5a6: Pull complete
+downstream	Run downstream tests	2026-12-23T17:53:37.3335494Z d55abb2a91a4: Pull complete
+downstream	Run downstream tests	2026-12-23T17:53:38.8819044Z ec93e39fa999: Pull complete
+downstream	Run downstream tests	2026-12-23T17:53:38.8839938Z d314edef81a7: Pull complete
+downstream	Run downstream tests	2026-12-23T17:53:38.8840744Z 75e0695c8c63: Pull complete
+downstream	Run downstream tests	2026-12-23T17:53:38.8841629Z Digest: sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f
+downstream	Run downstream tests	2026-12-23T17:53:38.8843773Z Status: Downloaded newer image for node@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f
+downstream	Run downstream tests	2026-12-23T17:53:38.8849307Z docker.io/library/node:24.24.0-bookworm@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f
+downstream	Run downstream tests	2026-12-23T17:53:43.6795580Z 
+downstream	Run downstream tests	2026-12-23T17:53:43.6796249Z added 1 package in 504ms
+downstream	Run downstream tests	2026-12-23T17:53:43.6808512Z npm notice
+downstream	Run downstream tests	2026-12-23T17:53:43.6809071Z npm notice New major version of npm available! 11.21.3 -> 12.2.3
+downstream	Run downstream tests	2026-12-23T17:53:43.6810059Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+downstream	Run downstream tests	2026-12-23T17:53:43.6810751Z npm notice To update run: npm install -g npm@12.2.3
+downstream	Run downstream tests	2026-12-23T17:53:43.6811282Z npm notice
+downstream	Run downstream tests	2026-12-23T17:53:59.7377322Z npm notice
+downstream	Run downstream tests	2026-12-23T17:53:59.7383225Z npm notice package: undici@8.10.2
+downstream	Run downstream tests	2026-12-23T17:53:59.7419641Z npm notice Tarball Contents
+downstream	Run downstream tests	2026-12-23T17:53:59.7420109Z npm notice 1.1kB LICENSE
+downstream	Run downstream tests	2026-12-23T17:53:59.7420707Z npm notice 33.2kB README.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7421256Z npm notice 8.6kB docs/docs/api/Agent.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7421899Z npm notice 6.9kB docs/docs/api/api-lifecycle.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7422538Z npm notice 7.9kB docs/docs/api/BalancedPool.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7423743Z npm notice 4.9kB docs/docs/api/CacheStorage.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7424400Z npm notice 11.4kB docs/docs/api/CacheStore.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7425009Z npm notice 18.3kB docs/docs/api/Client.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7425618Z npm notice 1.9kB docs/docs/api/ClientStats.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7426234Z npm notice 7.5kB docs/docs/api/Connector.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7426834Z npm notice 3.1kB docs/docs/api/ContentType.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7427952Z npm notice 5.5kB docs/docs/api/Cookies.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7428563Z npm notice 3.3kB docs/docs/api/Debug.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7429195Z npm notice 15.8kB docs/docs/api/DiagnosticsChannel.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7429890Z npm notice 27.4kB docs/docs/api/Dispatcher.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7430527Z npm notice 5.7kB docs/docs/api/EnvHttpProxyAgent.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7431151Z npm notice 14.6kB docs/docs/api/Errors.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7431727Z npm notice 9.7kB docs/docs/api/EventSource.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7432315Z npm notice 17.2kB docs/docs/api/Fetch.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7433317Z npm notice 3.3kB docs/docs/api/GlobalInstallation.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7434081Z npm notice 13.2kB docs/docs/api/H2CClient.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7434714Z npm notice 12.4kB docs/docs/api/Interceptors.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7435370Z npm notice 18.1kB docs/docs/api/MockAgent.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7436025Z npm notice 10.7kB docs/docs/api/MockCallHistory.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7436738Z npm notice 4.9kB docs/docs/api/MockCallHistoryLog.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7437449Z npm notice 6.4kB docs/docs/api/MockClient.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7438154Z npm notice 1.7kB docs/docs/api/MockErrors.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7438736Z npm notice 19.8kB docs/docs/api/MockPool.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7439284Z npm notice 8.3kB docs/docs/api/Pool.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7439832Z npm notice 3.3kB docs/docs/api/PoolStats.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7440388Z npm notice 8.5kB docs/docs/api/ProxyAgent.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7440980Z npm notice 8.8kB docs/docs/api/RedirectHandler.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7441575Z npm notice 5.0kB docs/docs/api/RetryAgent.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7442397Z npm notice 7.3kB docs/docs/api/RetryHandler.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7445643Z npm notice 6.9kB docs/docs/api/RoundRobinPool.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7446301Z npm notice 11.5kB docs/docs/api/SnapshotAgent.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7446888Z npm notice 7.9kB docs/docs/api/Socks5ProxyAgent.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7447464Z npm notice 2.6kB docs/docs/api/Util.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7447950Z npm notice 14.4kB docs/docs/api/WebSocket.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7448548Z npm notice 2.1kB docs/docs/best-practices/client-certificate.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7450261Z npm notice 3.2kB docs/docs/best-practices/crawling.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7451042Z npm notice 5.8kB docs/docs/best-practices/migrating-from-v7-to-v8.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7451727Z npm notice 5.5kB docs/docs/best-practices/mocking-request.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7452116Z npm notice 3.3kB docs/docs/best-practices/proxy.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7452510Z npm notice 6.6kB docs/docs/best-practices/undici-vs-builtin-fetch.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7453237Z npm notice 2.2kB docs/docs/best-practices/writing-tests.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7453829Z npm notice 6.9kB docs/docs/getting-started.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7454297Z npm notice 33.3kB docs/docs/index.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7454811Z npm notice 4.2kB docs/docs/site.json
+downstream	Run downstream tests	2026-12-23T17:53:59.7455346Z npm notice 4.9kB docs/docs/type-map.json
+downstream	Run downstream tests	2026-12-23T17:53:59.7455798Z npm notice 2.5kB index-fetch.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7456195Z npm notice 87B index.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7456535Z npm notice 8.6kB index.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7457382Z npm notice 1.1kB lib/api/abort-signal.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7457807Z npm notice 2.8kB lib/api/api-connect.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7458230Z npm notice 6.0kB lib/api/api-pipeline.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7458653Z npm notice 6.7kB lib/api/api-request.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7459062Z npm notice 6.2kB lib/api/api-stream.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7459463Z npm notice 3.1kB lib/api/api-upgrade.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7459877Z npm notice 264B lib/api/index.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7460257Z npm notice 15.5kB lib/api/readable.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7460720Z npm notice 7.5kB lib/cache/memory-cache-store.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7461272Z npm notice 11.6kB lib/cache/sqlite-cache-store.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7461801Z npm notice 6.3kB lib/core/connect.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7462203Z npm notice 2.7kB lib/core/constants.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7462615Z npm notice 6.6kB lib/core/diagnostics.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7463446Z npm notice 13.4kB lib/core/errors.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7463838Z npm notice 15.2kB lib/core/request.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7464222Z npm notice 11.8kB lib/core/socks5-client.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7464641Z npm notice 6.1kB lib/core/socks5-utils.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7465051Z npm notice 3.1kB lib/core/symbols.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7465427Z npm notice 3.6kB lib/core/tree.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7465825Z npm notice 26.4kB lib/core/util.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7466229Z npm notice 5.4kB lib/dispatcher/agent.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7466697Z npm notice 5.7kB lib/dispatcher/balanced-pool.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7467256Z npm notice 47.5kB lib/dispatcher/client-h1.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7467774Z npm notice 50.3kB lib/dispatcher/client-h2.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7468282Z npm notice 22.7kB lib/dispatcher/client.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7468726Z npm notice 4.8kB lib/dispatcher/dispatcher-base.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7469223Z npm notice 1.7kB lib/dispatcher/dispatcher.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7469773Z npm notice 2.8kB lib/dispatcher/dispatcher1-wrapper.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7470415Z npm notice 6.7kB lib/dispatcher/env-http-proxy-agent.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7470914Z npm notice 4.6kB lib/dispatcher/fixed-queue.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7471375Z npm notice 1.4kB lib/dispatcher/h2c-client.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7471821Z npm notice 6.8kB lib/dispatcher/pool-base.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7472662Z npm notice 6.4kB lib/dispatcher/pool.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7474012Z npm notice 13.4kB lib/dispatcher/proxy-agent.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7474553Z npm notice 813B lib/dispatcher/retry-agent.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7475088Z npm notice 4.4kB lib/dispatcher/round-robin-pool.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7475765Z npm notice 11.2kB lib/dispatcher/socks5-proxy-agent.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7476105Z npm notice 793B lib/encoding/index.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7476395Z npm notice 2.2kB lib/global.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7476680Z npm notice 25.4kB lib/handler/cache-handler.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7477042Z npm notice 3.8kB lib/handler/cache-revalidation-handler.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7477416Z npm notice 1.5kB lib/handler/decorator-handler.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7477768Z npm notice 11.7kB lib/handler/deduplication-handler.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7478113Z npm notice 9.0kB lib/handler/redirect-handler.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7478436Z npm notice 18.8kB lib/handler/retry-handler.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7478739Z npm notice 20.6kB lib/interceptor/cache.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7479053Z npm notice 12.4kB lib/interceptor/decompress.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7479373Z npm notice 4.2kB lib/interceptor/deduplicate.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7479672Z npm notice 14.6kB lib/interceptor/dns.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7479975Z npm notice 2.4kB lib/interceptor/dump.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7480280Z npm notice 1.2kB lib/interceptor/redirect.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7480608Z npm notice 2.4kB lib/interceptor/response-error.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7480928Z npm notice 419B lib/interceptor/retry.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7481216Z npm notice 4.3kB lib/llhttp/constants.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7481507Z npm notice 17.1kB lib/llhttp/constants.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7481823Z npm notice 72.5kB lib/llhttp/llhttp_simd-wasm.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7482145Z npm notice 72.3kB lib/llhttp/llhttp-wasm.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7482441Z npm notice 162B lib/llhttp/utils.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7482721Z npm notice 526B lib/llhttp/utils.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7483330Z npm notice 7.7kB lib/mock/mock-agent.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7483813Z npm notice 8.1kB lib/mock/mock-call-history.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7484383Z npm notice 1.7kB lib/mock/mock-client.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7484787Z npm notice 707B lib/mock/mock-errors.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7485087Z npm notice 7.7kB lib/mock/mock-interceptor.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7485405Z npm notice 1.7kB lib/mock/mock-pool.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7485690Z npm notice 1.4kB lib/mock/mock-symbols.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7485978Z npm notice 21.3kB lib/mock/mock-utils.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7486329Z npm notice 1.2kB lib/mock/pending-interceptors-formatter.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7486717Z npm notice 12.0kB lib/mock/snapshot-agent.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7487222Z npm notice 21.5kB lib/mock/snapshot-recorder.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7487544Z npm notice 4.9kB lib/mock/snapshot-utils.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7487845Z npm notice 22.5kB lib/util/cache.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7488117Z npm notice 20.2kB lib/util/date.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7488412Z npm notice 2.1kB lib/util/runtime-features.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7488722Z npm notice 600B lib/util/stats.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7488985Z npm notice 12.0kB lib/util/timers.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7489301Z npm notice 21.3kB lib/web/cache/cache.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7489603Z npm notice 3.8kB lib/web/cache/cachestorage.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7489906Z npm notice 1.0kB lib/web/cache/util.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7490193Z npm notice 306B lib/web/cookies/constants.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7490487Z npm notice 4.8kB lib/web/cookies/index.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7490788Z npm notice 13.0kB lib/web/cookies/parse.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7491077Z npm notice 9.3kB lib/web/cookies/util.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7491416Z npm notice 12.9kB lib/web/eventsource/eventsource-stream.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7491792Z npm notice 15.5kB lib/web/eventsource/eventsource.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7492119Z npm notice 1.7kB lib/web/eventsource/util.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7492411Z npm notice 19.0kB lib/web/fetch/body.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7492706Z npm notice 3.6kB lib/web/fetch/constants.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7493231Z npm notice 17.7kB lib/web/fetch/data-url.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7493545Z npm notice 18.3kB lib/web/fetch/formdata-parser.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7493861Z npm notice 8.0kB lib/web/fetch/formdata.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7494139Z npm notice 890B lib/web/fetch/global.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7494555Z npm notice 21.0kB lib/web/fetch/headers.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7494841Z npm notice 91.3kB lib/web/fetch/index.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7495115Z npm notice 1.1kB lib/web/fetch/LICENSE
+downstream	Run downstream tests	2026-12-23T17:53:59.7495389Z npm notice 37.1kB lib/web/fetch/request.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7495671Z npm notice 19.8kB lib/web/fetch/response.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7495953Z npm notice 48.9kB lib/web/fetch/util.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7496218Z npm notice 6.7kB lib/web/infra/index.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7496544Z npm notice 385B lib/web/subresource-integrity/Readme.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7496963Z npm notice 9.6kB lib/web/subresource-integrity/subresource-integrity.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7497353Z npm notice 29.2kB lib/web/webidl/index.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7497667Z npm notice 14.2kB lib/web/websocket/connection.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7498002Z npm notice 2.1kB lib/web/websocket/constants.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7498313Z npm notice 7.8kB lib/web/websocket/events.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7498621Z npm notice 3.2kB lib/web/websocket/frame.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7498959Z npm notice 3.1kB lib/web/websocket/permessage-deflate.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7499307Z npm notice 16.4kB lib/web/websocket/receiver.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7499615Z npm notice 2.6kB lib/web/websocket/sender.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7500000Z npm notice 2.8kB lib/web/websocket/stream/websocketerror.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7500413Z npm notice 17.9kB lib/web/websocket/stream/websocketstream.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7500775Z npm notice 9.7kB lib/web/websocket/util.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7501083Z npm notice 25.0kB lib/web/websocket/websocket.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7501383Z npm notice 6.3kB package.json
+downstream	Run downstream tests	2026-12-23T17:53:59.7501645Z npm notice 312B scripts/strip-comments.js
+downstream	Run downstream tests	2026-12-23T17:53:59.7501929Z npm notice 1.1kB types/agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7502194Z npm notice 1.6kB types/api.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7502468Z npm notice 1.0kB types/balanced-pool.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7503630Z npm notice 4.4kB types/cache-interceptor.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7504182Z npm notice 1.3kB types/cache.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7504612Z npm notice 456B types/client-stats.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7504898Z npm notice 8.9kB types/client.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7505179Z npm notice 1.1kB types/connector.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7505466Z npm notice 561B types/content-type.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7505740Z npm notice 696B types/cookies.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7506212Z npm notice 1.8kB types/diagnostics-channel.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7506527Z npm notice 14.8kB types/dispatcher.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7506827Z npm notice 169B types/dispatcher1-wrapper.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7507151Z npm notice 732B types/env-http-proxy-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7507447Z npm notice 5.1kB types/errors.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7507718Z npm notice 1.8kB types/eventsource.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7507993Z npm notice 7.4kB types/fetch.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7508258Z npm notice 5.0kB types/formdata.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7508544Z npm notice 275B types/global-dispatcher.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7508852Z npm notice 176B types/global-origin.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7509140Z npm notice 4.3kB types/h2c-client.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7509418Z npm notice 508B types/handlers.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7509704Z npm notice 3.5kB types/header.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7509965Z npm notice 4.7kB types/index.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7510248Z npm notice 3.8kB types/interceptors.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7510539Z npm notice 3.6kB types/mock-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7510828Z npm notice 5.6kB types/mock-call-history.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7511125Z npm notice 1.1kB types/mock-client.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7511402Z npm notice 336B types/mock-errors.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7511687Z npm notice 4.1kB types/mock-interceptor.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7511990Z npm notice 1.0kB types/mock-pool.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7512260Z npm notice 599B types/patch.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7512527Z npm notice 663B types/pool-stats.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7512982Z npm notice 1.4kB types/pool.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7513381Z npm notice 1.2kB types/proxy-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7513658Z npm notice 1.9kB types/readable.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7513927Z npm notice 455B types/README.md
+downstream	Run downstream tests	2026-12-23T17:53:59.7514188Z npm notice 233B types/retry-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7514468Z npm notice 3.3kB types/retry-handler.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7514768Z npm notice 1.5kB types/round-robin-pool.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7515067Z npm notice 3.3kB types/snapshot-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7515374Z npm notice 983B types/socks5-proxy-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7515661Z npm notice 623B types/util.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7515913Z npm notice 245B types/utility.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7516175Z npm notice 9.1kB types/webidl.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7516433Z npm notice 4.7kB types/websocket.d.ts
+downstream	Run downstream tests	2026-12-23T17:53:59.7516698Z npm notice Tarball Details
+downstream	Run downstream tests	2026-12-23T17:53:59.7516942Z npm notice name: undici
+downstream	Run downstream tests	2026-12-23T17:53:59.7517178Z npm notice version: 8.10.2
+downstream	Run downstream tests	2026-12-23T17:53:59.7517435Z npm notice filename: undici-8.10.2.tgz
+downstream	Run downstream tests	2026-12-23T17:53:59.7517712Z npm notice package size: 465.9 kB
+downstream	Run downstream tests	2026-12-23T17:53:59.7517984Z npm notice unpacked size: 1.9 MB
+downstream	Run downstream tests	2026-12-23T17:53:59.7518336Z npm notice shasum: eda0280b3496a4912dbea4146e1914d13ca648fd
+downstream	Run downstream tests	2026-12-23T17:53:59.7518747Z npm notice integrity: sha512-cMXpd4L1JjsCK[...]/1Zxgc0uh7apg==
+downstream	Run downstream tests	2026-12-23T17:53:59.7519102Z npm notice total files: 214
+downstream	Run downstream tests	2026-12-23T17:53:59.7519357Z npm notice
+downstream	Run downstream tests	2026-12-23T17:53:59.7519559Z undici-8.10.2.tgz
+downstream	Run downstream tests	2026-12-23T17:54:00.4019168Z 
+downstream	Run downstream tests	2026-12-23T17:54:00.4019674Z added 1 package in 326ms
+downstream	Run downstream tests	2026-12-23T17:54:00.7495253Z COMMITKIN_PACKAGE {"artifact":"ca0fd9db80e068638bb40ae98059eec653ff5c88f60fdf7b92a3e2c61bc3365c","installed":"ca0fd9db80e068638bb40ae98059eec653ff5c88f60fdf7b92a3e2c61bc3365c","dependencies":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}
+downstream	Run downstream tests	2026-12-23T17:54:00.7497335Z COMMITKIN_TEST_START
+downstream	Run downstream tests	2026-12-23T17:54:01.2971616Z COMMITKIN_RESULTS {"passed":2,"failures":[]}
+downstream	Run downstream tests	2026-12-23T17:54:02.2477282Z npm notice
+downstream	Run downstream tests	2026-12-23T17:54:02.2479179Z npm notice package: undici@8.10.2
+downstream	Run downstream tests	2026-12-23T17:54:02.2479664Z npm notice Tarball Contents
+downstream	Run downstream tests	2026-12-23T17:54:02.2509478Z npm notice 1.1kB LICENSE
+downstream	Run downstream tests	2026-12-23T17:54:02.2509830Z npm notice 33.2kB README.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2511884Z npm notice 8.6kB docs/docs/api/Agent.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2512551Z npm notice 6.9kB docs/docs/api/api-lifecycle.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2513487Z npm notice 7.9kB docs/docs/api/BalancedPool.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2514750Z npm notice 4.9kB docs/docs/api/CacheStorage.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2515578Z npm notice 11.4kB docs/docs/api/CacheStore.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2516279Z npm notice 18.3kB docs/docs/api/Client.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2516969Z npm notice 1.9kB docs/docs/api/ClientStats.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2517700Z npm notice 7.5kB docs/docs/api/Connector.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2518208Z npm notice 3.1kB docs/docs/api/ContentType.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2518862Z npm notice 5.5kB docs/docs/api/Cookies.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2519518Z npm notice 3.3kB docs/docs/api/Debug.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2520049Z npm notice 15.8kB docs/docs/api/DiagnosticsChannel.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2520684Z npm notice 27.4kB docs/docs/api/Dispatcher.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2521327Z npm notice 5.7kB docs/docs/api/EnvHttpProxyAgent.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2522004Z npm notice 14.6kB docs/docs/api/Errors.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2522501Z npm notice 9.7kB docs/docs/api/EventSource.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2523231Z npm notice 17.2kB docs/docs/api/Fetch.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2523730Z npm notice 3.3kB docs/docs/api/GlobalInstallation.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2524310Z npm notice 13.2kB docs/docs/api/H2CClient.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2524795Z npm notice 12.4kB docs/docs/api/Interceptors.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2525299Z npm notice 18.1kB docs/docs/api/MockAgent.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2525622Z npm notice 10.7kB docs/docs/api/MockCallHistory.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2525969Z npm notice 4.9kB docs/docs/api/MockCallHistoryLog.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2526299Z npm notice 6.4kB docs/docs/api/MockClient.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2526600Z npm notice 1.7kB docs/docs/api/MockErrors.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2527140Z npm notice 19.8kB docs/docs/api/MockPool.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2527444Z npm notice 8.3kB docs/docs/api/Pool.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2527732Z npm notice 3.3kB docs/docs/api/PoolStats.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2528072Z npm notice 8.5kB docs/docs/api/ProxyAgent.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2528388Z npm notice 8.8kB docs/docs/api/RedirectHandler.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2528712Z npm notice 5.0kB docs/docs/api/RetryAgent.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2529013Z npm notice 7.3kB docs/docs/api/RetryHandler.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2529335Z npm notice 6.9kB docs/docs/api/RoundRobinPool.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2529653Z npm notice 11.5kB docs/docs/api/SnapshotAgent.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2529974Z npm notice 7.9kB docs/docs/api/Socks5ProxyAgent.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2530281Z npm notice 2.6kB docs/docs/api/Util.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2530559Z npm notice 14.4kB docs/docs/api/WebSocket.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2530920Z npm notice 2.1kB docs/docs/best-practices/client-certificate.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2531342Z npm notice 3.2kB docs/docs/best-practices/crawling.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2531755Z npm notice 5.8kB docs/docs/best-practices/migrating-from-v7-to-v8.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2532486Z npm notice 5.5kB docs/docs/best-practices/mocking-request.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2533194Z npm notice 3.3kB docs/docs/best-practices/proxy.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2533585Z npm notice 6.6kB docs/docs/best-practices/undici-vs-builtin-fetch.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2534008Z npm notice 2.2kB docs/docs/best-practices/writing-tests.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2534368Z npm notice 6.9kB docs/docs/getting-started.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2534672Z npm notice 33.3kB docs/docs/index.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2534939Z npm notice 4.2kB docs/docs/site.json
+downstream	Run downstream tests	2026-12-23T17:54:02.2535212Z npm notice 4.9kB docs/docs/type-map.json
+downstream	Run downstream tests	2026-12-23T17:54:02.2535489Z npm notice 2.5kB index-fetch.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2535763Z npm notice 87B index.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2536006Z npm notice 8.6kB index.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2536285Z npm notice 1.1kB lib/api/abort-signal.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2536585Z npm notice 2.8kB lib/api/api-connect.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2536877Z npm notice 6.0kB lib/api/api-pipeline.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2537155Z npm notice 6.7kB lib/api/api-request.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2537564Z npm notice 6.2kB lib/api/api-stream.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2537845Z npm notice 3.1kB lib/api/api-upgrade.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2538293Z npm notice 264B lib/api/index.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2538562Z npm notice 15.5kB lib/api/readable.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2538865Z npm notice 7.5kB lib/cache/memory-cache-store.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2539203Z npm notice 11.6kB lib/cache/sqlite-cache-store.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2539512Z npm notice 6.3kB lib/core/connect.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2539788Z npm notice 2.7kB lib/core/constants.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2540075Z npm notice 6.6kB lib/core/diagnostics.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2540349Z npm notice 13.4kB lib/core/errors.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2540705Z npm notice 15.2kB lib/core/request.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2541147Z npm notice 11.8kB lib/core/socks5-client.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2541609Z npm notice 6.1kB lib/core/socks5-utils.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2542039Z npm notice 3.1kB lib/core/symbols.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2542563Z npm notice 3.6kB lib/core/tree.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2543210Z npm notice 26.4kB lib/core/util.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2543538Z npm notice 5.4kB lib/dispatcher/agent.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2543881Z npm notice 5.7kB lib/dispatcher/balanced-pool.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2544217Z npm notice 47.5kB lib/dispatcher/client-h1.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2544524Z npm notice 50.3kB lib/dispatcher/client-h2.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2544821Z npm notice 22.7kB lib/dispatcher/client.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2545154Z npm notice 4.8kB lib/dispatcher/dispatcher-base.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2545489Z npm notice 1.7kB lib/dispatcher/dispatcher.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2545828Z npm notice 2.8kB lib/dispatcher/dispatcher1-wrapper.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2546198Z npm notice 6.7kB lib/dispatcher/env-http-proxy-agent.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2546714Z npm notice 4.6kB lib/dispatcher/fixed-queue.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2547032Z npm notice 1.4kB lib/dispatcher/h2c-client.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2547333Z npm notice 6.8kB lib/dispatcher/pool-base.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2547628Z npm notice 6.4kB lib/dispatcher/pool.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2547934Z npm notice 13.4kB lib/dispatcher/proxy-agent.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2548251Z npm notice 813B lib/dispatcher/retry-agent.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2548579Z npm notice 4.4kB lib/dispatcher/round-robin-pool.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2548934Z npm notice 11.2kB lib/dispatcher/socks5-proxy-agent.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2549264Z npm notice 793B lib/encoding/index.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2549534Z npm notice 2.2kB lib/global.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2549814Z npm notice 25.4kB lib/handler/cache-handler.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2550159Z npm notice 3.8kB lib/handler/cache-revalidation-handler.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2550520Z npm notice 1.5kB lib/handler/decorator-handler.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2550863Z npm notice 11.7kB lib/handler/deduplication-handler.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2551210Z npm notice 9.0kB lib/handler/redirect-handler.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2551524Z npm notice 18.8kB lib/handler/retry-handler.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2551829Z npm notice 20.6kB lib/interceptor/cache.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2552129Z npm notice 12.4kB lib/interceptor/decompress.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2552440Z npm notice 4.2kB lib/interceptor/deduplicate.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2552744Z npm notice 14.6kB lib/interceptor/dns.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2553261Z npm notice 2.4kB lib/interceptor/dump.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2553548Z npm notice 1.2kB lib/interceptor/redirect.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2553865Z npm notice 2.4kB lib/interceptor/response-error.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2554172Z npm notice 419B lib/interceptor/retry.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2554454Z npm notice 4.3kB lib/llhttp/constants.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2554738Z npm notice 17.1kB lib/llhttp/constants.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2555047Z npm notice 72.5kB lib/llhttp/llhttp_simd-wasm.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2555358Z npm notice 72.3kB lib/llhttp/llhttp-wasm.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2555687Z npm notice 162B lib/llhttp/utils.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2555954Z npm notice 526B lib/llhttp/utils.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2556227Z npm notice 7.7kB lib/mock/mock-agent.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2556611Z npm notice 8.1kB lib/mock/mock-call-history.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2557044Z npm notice 1.7kB lib/mock/mock-client.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2557634Z npm notice 707B lib/mock/mock-errors.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2558093Z npm notice 7.7kB lib/mock/mock-interceptor.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2558547Z npm notice 1.7kB lib/mock/mock-pool.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2558988Z npm notice 1.4kB lib/mock/mock-symbols.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2559420Z npm notice 21.3kB lib/mock/mock-utils.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2559963Z npm notice 1.2kB lib/mock/pending-interceptors-formatter.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2560525Z npm notice 12.0kB lib/mock/snapshot-agent.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2561024Z npm notice 21.5kB lib/mock/snapshot-recorder.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2561511Z npm notice 4.9kB lib/mock/snapshot-utils.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2561960Z npm notice 22.5kB lib/util/cache.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2562367Z npm notice 20.2kB lib/util/date.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2562965Z npm notice 2.1kB lib/util/runtime-features.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2563421Z npm notice 600B lib/util/stats.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2563832Z npm notice 12.0kB lib/util/timers.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2564267Z npm notice 21.3kB lib/web/cache/cache.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2564729Z npm notice 3.8kB lib/web/cache/cachestorage.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2565202Z npm notice 1.0kB lib/web/cache/util.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2565632Z npm notice 306B lib/web/cookies/constants.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2566093Z npm notice 4.8kB lib/web/cookies/index.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2566553Z npm notice 13.0kB lib/web/cookies/parse.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2566991Z npm notice 9.3kB lib/web/cookies/util.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2567516Z npm notice 12.9kB lib/web/eventsource/eventsource-stream.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2568111Z npm notice 15.5kB lib/web/eventsource/eventsource.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2568875Z npm notice 1.7kB lib/web/eventsource/util.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2569327Z npm notice 19.0kB lib/web/fetch/body.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2569770Z npm notice 3.6kB lib/web/fetch/constants.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2570262Z npm notice 17.7kB lib/web/fetch/data-url.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2570786Z npm notice 18.3kB lib/web/fetch/formdata-parser.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2571319Z npm notice 8.0kB lib/web/fetch/formdata.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2571744Z npm notice 890B lib/web/fetch/global.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2572162Z npm notice 21.0kB lib/web/fetch/headers.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2572592Z npm notice 91.3kB lib/web/fetch/index.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2573171Z npm notice 1.1kB lib/web/fetch/LICENSE
+downstream	Run downstream tests	2026-12-23T17:54:02.2573601Z npm notice 37.1kB lib/web/fetch/request.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2574043Z npm notice 19.8kB lib/web/fetch/response.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2574458Z npm notice 48.9kB lib/web/fetch/util.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2574858Z npm notice 6.7kB lib/web/infra/index.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2575346Z npm notice 385B lib/web/subresource-integrity/Readme.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2575989Z npm notice 9.6kB lib/web/subresource-integrity/subresource-integrity.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2576598Z npm notice 29.2kB lib/web/webidl/index.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2577067Z npm notice 14.2kB lib/web/websocket/connection.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2577578Z npm notice 2.1kB lib/web/websocket/constants.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2578061Z npm notice 7.8kB lib/web/websocket/events.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2578512Z npm notice 3.2kB lib/web/websocket/frame.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2579040Z npm notice 3.1kB lib/web/websocket/permessage-deflate.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2579570Z npm notice 16.4kB lib/web/websocket/receiver.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2580036Z npm notice 2.6kB lib/web/websocket/sender.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2580557Z npm notice 2.8kB lib/web/websocket/stream/websocketerror.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2581185Z npm notice 17.9kB lib/web/websocket/stream/websocketstream.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2581739Z npm notice 9.7kB lib/web/websocket/util.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2582229Z npm notice 25.0kB lib/web/websocket/websocket.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2582694Z npm notice 6.3kB package.json
+downstream	Run downstream tests	2026-12-23T17:54:02.2583237Z npm notice 312B scripts/strip-comments.js
+downstream	Run downstream tests	2026-12-23T17:54:02.2583674Z npm notice 1.1kB types/agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2584066Z npm notice 1.6kB types/api.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2584462Z npm notice 1.0kB types/balanced-pool.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2585116Z npm notice 4.4kB types/cache-interceptor.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2585568Z npm notice 1.3kB types/cache.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2585990Z npm notice 456B types/client-stats.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2586417Z npm notice 8.9kB types/client.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2586828Z npm notice 1.1kB types/connector.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2587252Z npm notice 561B types/content-type.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2587687Z npm notice 696B types/cookies.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2588128Z npm notice 1.8kB types/diagnostics-channel.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2588613Z npm notice 14.8kB types/dispatcher.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2589088Z npm notice 169B types/dispatcher1-wrapper.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2589597Z npm notice 732B types/env-http-proxy-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2590059Z npm notice 5.1kB types/errors.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2590479Z npm notice 1.8kB types/eventsource.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2590898Z npm notice 7.4kB types/fetch.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2591302Z npm notice 5.0kB types/formdata.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2591752Z npm notice 275B types/global-dispatcher.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2592215Z npm notice 176B types/global-origin.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2592657Z npm notice 4.3kB types/h2c-client.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2593314Z npm notice 508B types/handlers.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2593796Z npm notice 3.5kB types/header.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2594216Z npm notice 4.7kB types/index.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2594643Z npm notice 3.8kB types/interceptors.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2595104Z npm notice 3.6kB types/mock-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2595573Z npm notice 5.6kB types/mock-call-history.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2596224Z npm notice 1.1kB types/mock-client.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2596680Z npm notice 336B types/mock-errors.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2597136Z npm notice 4.1kB types/mock-interceptor.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2597606Z npm notice 1.0kB types/mock-pool.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2598040Z npm notice 599B types/patch.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2598460Z npm notice 663B types/pool-stats.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2598896Z npm notice 1.4kB types/pool.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2599315Z npm notice 1.2kB types/proxy-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2599753Z npm notice 1.9kB types/readable.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2600175Z npm notice 455B types/README.md
+downstream	Run downstream tests	2026-12-23T17:54:02.2600580Z npm notice 233B types/retry-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2601027Z npm notice 3.3kB types/retry-handler.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2601499Z npm notice 1.5kB types/round-robin-pool.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2601988Z npm notice 3.3kB types/snapshot-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2602475Z npm notice 983B types/socks5-proxy-agent.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2603254Z npm notice 623B types/util.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2603657Z npm notice 245B types/utility.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2604059Z npm notice 9.1kB types/webidl.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2604479Z npm notice 4.7kB types/websocket.d.ts
+downstream	Run downstream tests	2026-12-23T17:54:02.2604903Z npm notice Tarball Details
+downstream	Run downstream tests	2026-12-23T17:54:02.2605290Z npm notice name: undici
+downstream	Run downstream tests	2026-12-23T17:54:02.2605663Z npm notice version: 8.10.2
+downstream	Run downstream tests	2026-12-23T17:54:02.2606058Z npm notice filename: undici-8.10.2.tgz
+downstream	Run downstream tests	2026-12-23T17:54:02.2606493Z npm notice package size: 465.9 kB
+downstream	Run downstream tests	2026-12-23T17:54:02.2606916Z npm notice unpacked size: 1.9 MB
+downstream	Run downstream tests	2026-12-23T17:54:02.2607420Z npm notice shasum: 63d6a10ab4f07011eee4d1ab04192a16945d3592
+downstream	Run downstream tests	2026-12-23T17:54:02.2608088Z npm notice integrity: sha512-Ja5unxrVJ0+k6[...]hQ1fVMwB2PnnQ==
+downstream	Run downstream tests	2026-12-23T17:54:02.2608643Z npm notice total files: 214
+downstream	Run downstream tests	2026-12-23T17:54:02.2609008Z npm notice
+downstream	Run downstream tests	2026-12-23T17:54:02.2609309Z undici-8.10.2.tgz
+downstream	Run downstream tests	2026-12-23T17:54:02.8934288Z 
+downstream	Run downstream tests	2026-12-23T17:54:02.8934943Z added 1 package in 327ms
+downstream	Run downstream tests	2026-12-23T17:54:03.2399634Z COMMITKIN_PACKAGE {"artifact":"363919ac62885a565dd9e8a28fd1c10d324b3e21c6e9a0f803dfdc1781a6b9bd","installed":"363919ac62885a565dd9e8a28fd1c10d324b3e21c6e9a0f803dfdc1781a6b9bd","dependencies":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}
+downstream	Run downstream tests	2026-12-23T17:54:03.2401496Z COMMITKIN_TEST_START
+downstream	Run downstream tests	2026-12-23T17:54:03.8008943Z COMMITKIN_RESULTS {"passed":0,"failures":["/work/test/global-fetch-h2-bridge.test.mjs importing undici preserves gzip decoding for Node global fetch over HTTP/2 SyntaxError Unexpected token '\\x1f', \"\\x1f\\ufffd\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\x03\"... is not valid JSON (content-encoding=null)","/work/test/global-fetch-h2-bridge.test.mjs importing undici preserves redirects for Node global fetch over HTTP/2 AssertionError Expected values to be strictly equal:\n\n302 !== 200\n"]}
+downstream	Run downstream tests	2026-12-23T17:54:04.2235778Z ::***::
+downstream	Complete job	﻿2026-12-23T17:54:04.2421579Z Cleaning up orphan processes
