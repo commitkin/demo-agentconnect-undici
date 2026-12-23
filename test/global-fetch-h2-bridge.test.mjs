@@ -57,8 +57,18 @@ test('importing undici preserves gzip decoding for Node global fetch over HTTP/2
 
   const response = await globalThis.fetch(`https://127.0.0.1:${server.address().port}/repos/org/repo/pulls/1/reviews`)
   const text = await response.text()
-  const parsed = JSON.parse(text)
+  let parsed
+  try {
+    parsed = JSON.parse(text)
+  } catch (err) {
+    // Escape raw control bytes (including NUL from undecoded gzip headers) and replacement chars for readable reporting.
+    const safeMessage = err.message
+      .replace(/[\u0000-\u001f]/g, (ch) => `\\x${ch.charCodeAt(0).toString(16).padStart(2, '0')}`)
+      .replace(/\ufffd/g, '\\ufffd')
+    throw new SyntaxError(`${safeMessage} (content-encoding=${response.headers.get('content-encoding')})`)
+  }
   assert.equal(response.status, 200)
+  assert.equal(response.headers.get('content-encoding'), 'gzip')
   assert.deepEqual(parsed, { id: 1234567890123456, state: 'COMMENTED' })
 })
 
